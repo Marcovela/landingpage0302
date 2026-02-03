@@ -1,0 +1,7 @@
+{
+  "name": "Grupo Arce Sur E.I.R.L",
+  "description": "Líder en soluciones industriales en el sur del Perú. Especialistas en malla rachel, lonas, linóleo y servicios de soldadura, estructuras y tensionado profesional.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
